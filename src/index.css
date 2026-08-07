@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Myriad Pro';
+  src: local('Myriad Pro Light'),
+       local('MyriadPro-Light'),
+       local('MyriadPro Light'),
+       url('/fonts/MyriadPro-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Myriad Pro';
+  src: local('Myriad Pro Regular'),
+       local('MyriadPro-Regular'),
+       local('MyriadPro Regular'),
+       url('/fonts/MYRIADPRO-REGULAR.OTF') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Myriad Pro';
+  src: local('Myriad Pro SemiBold'),
+       local('MyriadPro-SemiBold'),
+       local('MyriadPro SemiBold'),
+       url('/fonts/MYRIADPRO-SEMIBOLD.OTF') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Myriad Pro';
+  src: local('Myriad Pro Bold'),
+       local('MyriadPro-Bold'),
+       local('MyriadPro Bold'),
+       url('/fonts/MYRIADPRO-BOLD.OTF') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html, body, #root {
+    font-family: 'Myriad Pro', Inter, system-ui, sans-serif;
+    font-weight: 400;
+    background-color: #03050A;
+    color: #F5F7FA;
+  }
+
+  body {
+    -webkit-font-smoothing: antialiased;
+    font-size: 16px;
+  }
+
+  * {
+    @apply box-border;
+  }
+}
+
+.glass {
+  background: rgba(11, 18, 38, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(154, 167, 184, 0.1);
+}
